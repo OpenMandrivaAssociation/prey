@@ -4,7 +4,7 @@
 Name: %{name}
 Summary: Lightweight application for tracking your stolen laptop
 Version:	1.9.1
-Release:	1
+Release:	2
 License: GPLv3
 Group: Monitoring
 Source0: http://preyproject.com/releases/0.5.4/prey-0.5.4-linux.zip
